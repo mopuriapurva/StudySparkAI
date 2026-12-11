@@ -1,0 +1,11 @@
+{
+  "name": "studyspark-k6-load-testing",
+  "version": "1.0.0",
+  "description": "Grafana k6 load test report generator for StudySpark",
+  "scripts": {
+    "report": "node generate-k6-report.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

@@ -1,0 +1,32 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+
+# Dart and Flutter
+.dart_tool/
+.packages
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.flutter-plugins-dependencies
+
+# Android secrets and local configuration
+**/android/local.properties
+**/key.properties
+*.jks
+*.keystore
+
+# Dependencies
+node_modules/
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp

@@ -1,0 +1,11 @@
+{
+  "name": "studyspark-master-reports",
+  "version": "1.0.0",
+  "description": "Combined Master Excel and HTML Dashboard generator for StudySpark",
+  "scripts": {
+    "generate": "node generate-master-report.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

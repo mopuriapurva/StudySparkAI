@@ -1,0 +1,15 @@
+{
+  "name": "studyspark-selenium-web-testing",
+  "version": "1.0.0",
+  "description": "Selenium WebDriver Page Object Model E2E Test Suite (500+ cases) for StudySpark Flutter Web",
+  "scripts": {
+    "test": "node run-selenium-tests.js"
+  },
+  "dependencies": {
+    "chai": "^4.5.0",
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "mocha": "^10.8.2",
+    "selenium-webdriver": "^4.27.0"
+  }
+}

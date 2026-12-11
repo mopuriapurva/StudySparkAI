@@ -1,0 +1,17 @@
+{
+  "name": "studyspark-appium-mobile-testing",
+  "version": "1.0.0",
+  "description": "Independent Appium 2 + WebdriverIO + UiAutomator2 Android E2E Suite (300+ cases) for StudySpark APK",
+  "scripts": {
+    "test": "node run-appium-tests.js"
+  },
+  "dependencies": {
+    "appium": "^2.11.5",
+    "appium-uiautomator2-driver": "^3.8.0",
+    "chai": "^4.5.0",
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "mocha": "^10.8.2",
+    "webdriverio": "^9.4.0"
+  }
+}

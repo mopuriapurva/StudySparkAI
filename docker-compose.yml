@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: studyspark_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME:-studyspark}
+      POSTGRES_USER: ${DB_USER:-studyspark_user}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-studyspark_dev_pass}
+    ports:
+      - "${DB_PORT:-5432}:5432"
+    volumes:
+      - studyspark_pgdata:/var/lib/postgresql/data
+      - ./database/schema:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-studyspark_user} -d ${DB_NAME:-studyspark}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  studyspark_pgdata:
