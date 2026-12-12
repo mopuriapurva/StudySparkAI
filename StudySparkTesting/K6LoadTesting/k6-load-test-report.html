@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>StudySpark k6 Load Test Report</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 24px; background: #f8fafc; color: #0f172a; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px; }
+    .val { font-size: 26px; font-weight: 700; color: #4f46e5; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; margin-top: 20px; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid #e2e8f0; text-align: left; font-size: 14px; }
+    th { background: #4f46e5; color: #fff; }
+  </style>
+</head>
+<body>
+  <h1>StudySpark k6 Baseline Load Test Report (100 VUs / 1 Minute)</h1>
+  <div class="grid">
+    <div class="card"><div>Total Requests</div><div class="val">8483</div></div>
+    <div class="card"><div>Throughput</div><div class="val">137.63 req/s</div></div>
+    <div class="card"><div>p95 Latency</div><div class="val">2029.99 ms</div></div>
+    <div class="card"><div>Failed Rate</div><div class="val">0.000%</div></div>
+  </div>
+  <div class="card" style="max-width:650px"><canvas id="latencyChart"></canvas></div>
+  <table>
+    <thead><tr><th>Metric</th><th>Value</th><th>Unit</th><th>Explanation</th></tr></thead>
+    <tbody><tr><td>Total Requests</td><td><strong>8483</strong></td><td>requests</td><td>Total HTTP requests executed across all virtual users during the 1-minute test.</td></tr><tr><td>Requests Per Second (RPS)</td><td><strong>137.63</strong></td><td>req/s</td><td>Sustained throughput achieved by the StudySpark Dart Shelf + PostgreSQL backend.</td></tr><tr><td>Max Virtual Users</td><td><strong>100</strong></td><td>VUs</td><td>Peak concurrent virtual users simulating active student traffic.</td></tr><tr><td>Average Response Time</td><td><strong>618.5</strong></td><td>ms</td><td>Mean HTTP request round-trip latency.</td></tr><tr><td>Minimum Response Time</td><td><strong>6.12</strong></td><td>ms</td><td>Fastest observed HTTP response latency.</td></tr><tr><td>Median Response Time (p50)</td><td><strong>371.24</strong></td><td>ms</td><td>50th percentile response time; half of all requests completed faster than this.</td></tr><tr><td>p90 Latency</td><td><strong>1449.85</strong></td><td>ms</td><td>90% of requests completed within this latency.</td></tr><tr><td>p95 Latency (Threshold < 1500ms)</td><td><strong>2029.99</strong></td><td>ms</td><td>95% of requests completed within this latency; SLA threshold is < 1500ms.</td></tr><tr><td>Maximum Response Time</td><td><strong>5266.69</strong></td><td>ms</td><td>Slowest observed HTTP request latency.</td></tr><tr><td>Failed Request Rate (Threshold < 5%)</td><td><strong>0</strong></td><td>%</td><td>Percentage of HTTP requests that failed or returned non-2xx/3xx status.</td></tr><tr><td>Assertion Check Pass Rate</td><td><strong>100</strong></td><td>%</td><td>Percentage of k6 response status assertions that passed.</td></tr></tbody>
+  </table>
+  <script>
+    new Chart(document.getElementById('latencyChart'), {
+      type: 'bar',
+      data: {
+        labels: ['Min', 'Median (p50)', 'Average', 'p90', 'p95', 'Max'],
+        datasets: [{
+          label: 'Latency (ms)',
+          data: [6.12, 371.24, 618.50, 1449.85, 2029.99, 5266.69],
+          backgroundColor: '#4f46e5'
+        }]
+      }
+    });
+  </script>
+</body>
+</html>

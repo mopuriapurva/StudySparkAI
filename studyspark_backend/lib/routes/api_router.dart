@@ -74,79 +74,88 @@ Handler buildAppRouter({
   root.post('/api/auth/forgot-password', authController.forgotPassword);
   root.post('/api/auth/reset-password', authController.resetPassword);
 
-  // Protected API routes
-  final protected = Router();
-  protected.post('/api/auth/logout', authController.logout);
-  protected.post('/api/auth/change-password', authController.changePassword);
-  protected.get('/api/auth/me', authController.me);
+  final auth = authMiddleware(security);
+  Handler guard(Function fn) {
+    return (Request req) {
+      final h = fn is Handler ? fn : (Request r) => Function.apply(fn, [r]) as Future<Response>;
+      return auth(h)(req);
+    };
+  }
 
-  protected.get('/api/dashboard', analyticsAiController.dashboard);
+  Future<Response> Function(Request, String) guard1(
+      Future<Response> Function(Request, String) fn) {
+    return (Request req, String id) {
+      return Future.value(auth((r) => fn(r, id))(req));
+    };
+  }
 
-  protected.get('/api/subjects', academicController.listSubjects);
-  protected.post('/api/subjects', academicController.createSubject);
-  protected.put('/api/subjects/<id>', academicController.updateSubject);
-  protected.delete('/api/subjects/<id>', academicController.deleteSubject);
+  root.post('/api/auth/logout', guard(authController.logout));
+  root.post('/api/auth/change-password', guard(authController.changePassword));
+  root.get('/api/auth/me', guard(authController.me));
 
-  protected.get('/api/study-plans', studyPlanController.list);
-  protected.post('/api/study-plans', studyPlanController.create);
-  protected.post('/api/study-plans/generate', studyPlanController.generateSchedule);
-  protected.put('/api/study-plans/<id>', studyPlanController.update);
-  protected.delete('/api/study-plans/<id>', studyPlanController.delete);
+  root.get('/api/dashboard', guard(analyticsAiController.dashboard));
 
-  protected.get('/api/tasks', academicController.listTasks);
-  protected.post('/api/tasks', academicController.createTask);
-  protected.get('/api/tasks/<id>', academicController.getTask);
-  protected.put('/api/tasks/<id>', academicController.updateTask);
-  protected.patch('/api/tasks/<id>/complete', academicController.toggleTaskComplete);
-  protected.delete('/api/tasks/<id>', academicController.deleteTask);
+  root.get('/api/subjects', guard(academicController.listSubjects));
+  root.post('/api/subjects', guard(academicController.createSubject));
+  root.put('/api/subjects/<id>', guard1(academicController.updateSubject));
+  root.delete('/api/subjects/<id>', guard1(academicController.deleteSubject));
 
-  protected.get('/api/assignments', academicController.listAssignments);
-  protected.post('/api/assignments', academicController.createAssignment);
-  protected.put('/api/assignments/<id>', academicController.updateAssignment);
-  protected.patch('/api/assignments/<id>/submit', academicController.submitAssignment);
-  protected.delete('/api/assignments/<id>', academicController.deleteAssignment);
+  root.get('/api/study-plans', guard(studyPlanController.list));
+  root.post('/api/study-plans', guard(studyPlanController.create));
+  root.post('/api/study-plans/generate', guard(studyPlanController.generateSchedule));
+  root.put('/api/study-plans/<id>', guard1(studyPlanController.update));
+  root.delete('/api/study-plans/<id>', guard1(studyPlanController.delete));
 
-  protected.get('/api/examinations', academicController.listExaminations);
-  protected.post('/api/examinations', academicController.createExamination);
-  protected.put('/api/examinations/<id>', academicController.updateExamination);
-  protected.delete('/api/examinations/<id>', academicController.deleteExamination);
+  root.get('/api/tasks', guard(academicController.listTasks));
+  root.post('/api/tasks', guard(academicController.createTask));
+  root.get('/api/tasks/<id>', guard1(academicController.getTask));
+  root.put('/api/tasks/<id>', guard1(academicController.updateTask));
+  root.patch('/api/tasks/<id>/complete', guard1(academicController.toggleTaskComplete));
+  root.delete('/api/tasks/<id>', guard1(academicController.deleteTask));
 
-  protected.get('/api/revisions', academicController.listRevisions);
-  protected.post('/api/revisions', academicController.createRevision);
-  protected.put('/api/revisions/<id>', academicController.updateRevision);
-  protected.patch('/api/revisions/<id>/toggle', academicController.toggleRevision);
-  protected.delete('/api/revisions/<id>', academicController.deleteRevision);
+  root.get('/api/assignments', guard(academicController.listAssignments));
+  root.post('/api/assignments', guard(academicController.createAssignment));
+  root.put('/api/assignments/<id>', guard1(academicController.updateAssignment));
+  root.patch('/api/assignments/<id>/submit', guard1(academicController.submitAssignment));
+  root.delete('/api/assignments/<id>', guard1(academicController.deleteAssignment));
 
-  protected.get('/api/focus-sessions', analyticsAiController.listFocusSessions);
-  protected.get('/api/focus-sessions/stats', analyticsAiController.focusStats);
-  protected.post('/api/focus-sessions', analyticsAiController.createFocusSession);
-  protected.put('/api/focus-sessions/<id>', analyticsAiController.updateFocusSession);
-  protected.delete('/api/focus-sessions/<id>', analyticsAiController.deleteFocusSession);
+  root.get('/api/examinations', guard(academicController.listExaminations));
+  root.post('/api/examinations', guard(academicController.createExamination));
+  root.put('/api/examinations/<id>', guard1(academicController.updateExamination));
+  root.delete('/api/examinations/<id>', guard1(academicController.deleteExamination));
 
-  protected.get('/api/analytics', analyticsAiController.getAnalytics);
+  root.get('/api/revisions', guard(academicController.listRevisions));
+  root.post('/api/revisions', guard(academicController.createRevision));
+  root.put('/api/revisions/<id>', guard1(academicController.updateRevision));
+  root.patch('/api/revisions/<id>/toggle', guard1(academicController.toggleRevision));
+  root.delete('/api/revisions/<id>', guard1(academicController.deleteRevision));
 
-  protected.post('/api/ai/study-suggestions', analyticsAiController.aiStudySuggestions);
-  protected.post('/api/ai/task-breakdown', analyticsAiController.aiTaskBreakdown);
-  protected.post('/api/ai/revision-recommendations', analyticsAiController.aiRevisionRecommendations);
-  protected.post('/api/ai/ask', analyticsAiController.aiAskQuestion);
-  protected.post('/api/ai/study-plan', analyticsAiController.aiPersonalizedPlan);
+  root.get('/api/focus-sessions', guard(analyticsAiController.listFocusSessions));
+  root.get('/api/focus-sessions/stats', guard(analyticsAiController.focusStats));
+  root.post('/api/focus-sessions', guard(analyticsAiController.createFocusSession));
+  root.put('/api/focus-sessions/<id>', guard1(analyticsAiController.updateFocusSession));
+  root.delete('/api/focus-sessions/<id>', guard1(analyticsAiController.deleteFocusSession));
 
-  protected.get('/api/profile', analyticsAiController.getProfile);
-  protected.put('/api/profile', analyticsAiController.updateProfile);
-  protected.get('/api/settings', analyticsAiController.getSettings);
-  protected.put('/api/settings', analyticsAiController.updateSettings);
+  root.get('/api/analytics', guard(analyticsAiController.getAnalytics));
 
-  protected.get('/api/notifications', analyticsAiController.listNotifications);
-  protected.post('/api/notifications', analyticsAiController.createNotification);
-  protected.patch('/api/notifications/<id>/read', analyticsAiController.markNotificationRead);
-  protected.post('/api/notifications/read-all', analyticsAiController.markAllNotificationsRead);
-  protected.delete('/api/notifications/<id>', analyticsAiController.deleteNotification);
+  root.post('/api/ai/study-suggestions', guard(analyticsAiController.aiStudySuggestions));
+  root.post('/api/ai/task-breakdown', guard(analyticsAiController.aiTaskBreakdown));
+  root.post('/api/ai/revision-recommendations', guard(analyticsAiController.aiRevisionRecommendations));
+  root.post('/api/ai/ask', guard(analyticsAiController.aiAskQuestion));
+  root.post('/api/ai/study-plan', guard(analyticsAiController.aiPersonalizedPlan));
 
-  final protectedHandler = const Pipeline()
-      .addMiddleware(authMiddleware(security))
-      .addHandler(protected.call);
+  root.get('/api/profile', guard(analyticsAiController.getProfile));
+  root.put('/api/profile', guard(analyticsAiController.updateProfile));
+  root.get('/api/settings', guard(analyticsAiController.getSettings));
+  root.put('/api/settings', guard(analyticsAiController.updateSettings));
 
-  final cascade = Cascade().add(root.call).add(protectedHandler).add(notFoundJsonResponse);
+  root.get('/api/notifications', guard(analyticsAiController.listNotifications));
+  root.post('/api/notifications', guard(analyticsAiController.createNotification));
+  root.patch('/api/notifications/<id>/read', guard1(analyticsAiController.markNotificationRead));
+  root.post('/api/notifications/read-all', guard(analyticsAiController.markAllNotificationsRead));
+  root.delete('/api/notifications/<id>', guard1(analyticsAiController.deleteNotification));
+
+  final cascade = Cascade().add(root.call).add(notFoundJsonResponse);
 
   return const Pipeline()
       .addMiddleware(corsMiddleware(config.corsOrigin))

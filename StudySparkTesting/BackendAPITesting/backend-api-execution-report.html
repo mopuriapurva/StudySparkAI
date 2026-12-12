@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>StudySpark Backend API Test Report</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 24px; background: #f8fafc; color: #0f172a; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px; }
+    .val { font-size: 28px; font-weight: 700; color: #4f46e5; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid #e2e8f0; text-align: left; font-size: 14px; }
+    th { background: #4f46e5; color: #fff; }
+    .PASSED { color: #059669; font-weight: 700; }
+    .FAILED { color: #dc2626; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <h1>StudySpark Backend API Execution Report</h1>
+  <p>Generated: 2026-12-11T15:26:07.926Z | Duration: 4943 ms</p>
+  <div class="grid">
+    <div class="card"><div>Total Tests</div><div class="val">33</div></div>
+    <div class="card"><div>Passed</div><div class="val" style="color:#059669">33</div></div>
+    <div class="card"><div>Failed</div><div class="val" style="color:#dc2626">0</div></div>
+    <div class="card"><div>Pass Rate</div><div class="val">100.00%</div></div>
+  </div>
+  <div class="card" style="max-width:420px;margin-bottom:24px;"><canvas id="chart"></canvas></div>
+  <table>
+    <thead><tr><th>ID</th><th>Module</th><th>Test Case</th><th>Status</th><th>Duration</th><th>Error</th></tr></thead>
+    <tbody>
+      <tr><td>API-001</td><td>Health & Documentation</td><td>GET /api/health returns healthy database connection</td><td class="PASSED">PASSED</td><td>84 ms</td><td>-</td></tr><tr><td>API-002</td><td>Health & Documentation</td><td>GET /api/docs returns API endpoint inventory</td><td class="PASSED">PASSED</td><td>10 ms</td><td>-</td></tr><tr><td>API-003</td><td>Health & Documentation</td><td>Unknown route returns 404 JSON error</td><td class="PASSED">PASSED</td><td>6 ms</td><td>-</td></tr><tr><td>API-004</td><td>Authentication & Security</td><td>Rejects registration with weak password (422)</td><td class="PASSED">PASSED</td><td>29 ms</td><td>-</td></tr><tr><td>API-005</td><td>Authentication & Security</td><td>Rejects registration with invalid email (422)</td><td class="PASSED">PASSED</td><td>11 ms</td><td>-</td></tr><tr><td>API-006</td><td>Authentication & Security</td><td>Registers User A and returns JWT access + refresh tokens</td><td class="PASSED">PASSED</td><td>194 ms</td><td>-</td></tr><tr><td>API-007</td><td>Authentication & Security</td><td>Rejects duplicate email registration (409)</td><td class="PASSED">PASSED</td><td>21 ms</td><td>-</td></tr><tr><td>API-008</td><td>Authentication & Security</td><td>Registers User B for isolation testing</td><td class="PASSED">PASSED</td><td>158 ms</td><td>-</td></tr><tr><td>API-009</td><td>Authentication & Security</td><td>Rejects login with wrong password (401)</td><td class="PASSED">PASSED</td><td>79 ms</td><td>-</td></tr><tr><td>API-010</td><td>Authentication & Security</td><td>Logs in User A with valid credentials</td><td class="PASSED">PASSED</td><td>82 ms</td><td>-</td></tr><tr><td>API-011</td><td>Authentication & Security</td><td>Rejects protected endpoint without Authorization header (401)</td><td class="PASSED">PASSED</td><td>8 ms</td><td>-</td></tr><tr><td>API-012</td><td>Authentication & Security</td><td>Rejects protected endpoint with tampered token (401)</td><td class="PASSED">PASSED</td><td>14 ms</td><td>-</td></tr><tr><td>API-013</td><td>Authentication & Security</td><td>GET /api/auth/me returns authenticated user profile</td><td class="PASSED">PASSED</td><td>14 ms</td><td>-</td></tr><tr><td>API-014</td><td>Authentication & Security</td><td>Rotates refresh token and revokes old refresh token</td><td class="PASSED">PASSED</td><td>35 ms</td><td>-</td></tr><tr><td>API-015</td><td>Authentication & Security</td><td>Supports forgot-password and reset-password flow</td><td class="PASSED">PASSED</td><td>247 ms</td><td>-</td></tr><tr><td>API-016</td><td>Subjects & Study Planning</td><td>Creates a subject in PostgreSQL</td><td class="PASSED">PASSED</td><td>18 ms</td><td>-</td></tr><tr><td>API-017</td><td>Subjects & Study Planning</td><td>Rejects duplicate subject name for same user (409)</td><td class="PASSED">PASSED</td><td>20 ms</td><td>-</td></tr><tr><td>API-018</td><td>Subjects & Study Planning</td><td>Creates and updates a study plan block</td><td class="PASSED">PASSED</td><td>68 ms</td><td>-</td></tr><tr><td>API-019</td><td>Subjects & Study Planning</td><td>Auto-generates daily study schedule from available hours</td><td class="PASSED">PASSED</td><td>49 ms</td><td>-</td></tr><tr><td>API-020</td><td>Tasks CRUD, Filtering & Data Isolation</td><td>Creates a task and verifies persistence</td><td class="PASSED">PASSED</td><td>26 ms</td><td>-</td></tr><tr><td>API-021</td><td>Tasks CRUD, Filtering & Data Isolation</td><td>Searches and filters tasks accurately</td><td class="PASSED">PASSED</td><td>19 ms</td><td>-</td></tr><tr><td>API-022</td><td>Tasks CRUD, Filtering & Data Isolation</td><td>Enforces user data isolation: User B cannot view or delete User A task</td><td class="PASSED">PASSED</td><td>27 ms</td><td>-</td></tr><tr><td>API-023</td><td>Tasks CRUD, Filtering & Data Isolation</td><td>Rejects malformed UUID parameter (400)</td><td class="PASSED">PASSED</td><td>7 ms</td><td>-</td></tr><tr><td>API-024</td><td>Tasks CRUD, Filtering & Data Isolation</td><td>Toggles task completion status</td><td class="PASSED">PASSED</td><td>45 ms</td><td>-</td></tr><tr><td>API-025</td><td>Assignments, Examinations & Revision</td><td>Creates and submits an assignment</td><td class="PASSED">PASSED</td><td>53 ms</td><td>-</td></tr><tr><td>API-026</td><td>Assignments, Examinations & Revision</td><td>Creates examination and linked revision topic</td><td class="PASSED">PASSED</td><td>88 ms</td><td>-</td></tr><tr><td>API-027</td><td>Focus Tracking, Dashboard, Analytics & AI</td><td>Logs focus session and updates stats</td><td class="PASSED">PASSED</td><td>60 ms</td><td>-</td></tr><tr><td>API-028</td><td>Focus Tracking, Dashboard, Analytics & AI</td><td>GET /api/dashboard returns unified productivity summary</td><td class="PASSED">PASSED</td><td>59 ms</td><td>-</td></tr><tr><td>API-029</td><td>Focus Tracking, Dashboard, Analytics & AI</td><td>GET /api/analytics returns 7d and 30d analytics</td><td class="PASSED">PASSED</td><td>55 ms</td><td>-</td></tr><tr><td>API-030</td><td>Focus Tracking, Dashboard, Analytics & AI</td><td>AI Assistance endpoints work and honestly disclose fallback mode if unconfigured</td><td class="PASSED">PASSED</td><td>2830 ms</td><td>-</td></tr><tr><td>API-031</td><td>Profile, Settings, Notifications & Cleanup</td><td>Updates profile and settings</td><td class="PASSED">PASSED</td><td>27 ms</td><td>-</td></tr><tr><td>API-032</td><td>Profile, Settings, Notifications & Cleanup</td><td>Creates, reads, and deletes notification</td><td class="PASSED">PASSED</td><td>40 ms</td><td>-</td></tr><tr><td>API-033</td><td>Profile, Settings, Notifications & Cleanup</td><td>Deletes created entities and logs out cleanly</td><td class="PASSED">PASSED</td><td>75 ms</td><td>-</td></tr>
+    </tbody>
+  </table>
+  <script>
+    new Chart(document.getElementById('chart'), {
+      type: 'doughnut',
+      data: {
+        labels: ['Passed', 'Failed', 'Skipped'],
+        datasets: [{ data: [33, 0, 0], backgroundColor: ['#10b981', '#ef4444', '#f59e0b'] }]
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+[
+  {
+    "runTimestamp": "2026-12-11T15:49:35.418Z",
+    "status": "BLOCKED",
+    "total": 320,
+    "passed": 0,
+    "failed": 0,
+    "blocked": 320,
+    "device": "emulator-5554"
+  },
+  {
+    "runTimestamp": "2026-12-11T15:50:36.995Z",
+    "status": "BLOCKED",
+    "total": 320,
+    "passed": 0,
+    "failed": 0,
+    "blocked": 320,
+    "device": "emulator-5554"
+  }
+]

@@ -12,9 +12,14 @@ StudySpark/
 ├── StudySparkTesting/
 │   ├── BackendAPITesting/   # Node.js + Axios + Mocha + Chai + ExcelJS
 │   ├── K6LoadTesting/       # Grafana k6 (100 VUs / 1m) + Excel/HTML reports
-│   ├── SeleniumWebTesting/  # Page Object Model (500+ cases) for Flutter Web
-│   ├── AppiumMobileTesting/ # Separate Appium 2 + UiAutomator2 (300+ cases) for Android APK
+│   ├── SeleniumWebTesting/  # Page Object Model (575 cases) for Flutter Web
+│   ├── AppiumMobileTesting/ # Separate Appium 2 + UiAutomator2 (320 cases) for Android APK
 │   └── MasterReports/       # Combined Master Excel workbook & HTML dashboard
+├── automation/              # CI/CD Live GitHub Pages Selenium Framework (470+ cases, BASE_URL-driven)
+├── selenium-tests/          # Web Login & E2E Selenium suite (315 cases) + Excel report
+├── appium-tests/            # Mobile Appium E2E suite (315 cases) + Excel report
+├── Test Results/            # CI/CD output (Excel/, HTML/, Screenshots/, Logs/, JSON/, Summary/)
+├── .github/workflows/       # GitHub Actions deploy-and-test.yml (GitHub Pages + Live E2E)
 ├── scripts/                 # PowerShell environment, server, and test orchestration scripts
 ├── docs/                    # API & architecture documentation
 ├── docker-compose.yml       # PostgreSQL 16 container definition
@@ -78,4 +83,8 @@ To connect an Android emulator to localhost backend: `http://10.0.2.2:8080` is u
 - **Selenium Web E2E Tests**: `cd StudySparkTesting\SeleniumWebTesting; npm test`
 - **Appium Mobile E2E Tests**: `cd StudySparkTesting\AppiumMobileTesting; npm test`
 - **Master Combined Report**: `cd StudySparkTesting\MasterReports; npm run generate`
+- **CI/CD Live Deployment E2E Suite**: `cd automation; $env:BASE_URL="https://mopuriapurva.github.io/StudySparkAI/"; npm test`
 - **Full Pipeline**: `.\scripts\run-all-tests.ps1`
+
+## CI/CD & GitHub Pages
+See [docs/CICD_GUIDE.md](docs/CICD_GUIDE.md) and [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) for GitHub Pages configuration, workflow permissions, and live deployment verification.

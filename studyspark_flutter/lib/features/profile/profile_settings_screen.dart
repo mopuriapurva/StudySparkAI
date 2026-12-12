@@ -317,7 +317,10 @@ class _ProfileSettingsScreenState extends ConsumerState<ProfileSettingsScreen> {
                   identifier: 'logout_btn',
                   label: 'Logout',
                   style: FilledButton.styleFrom(backgroundColor: AppTheme.dangerRose),
-                  onPressed: () => ref.read(authProvider.notifier).logout(),
+                  onPressed: () {
+                    ref.read(selectedNavIndexProvider.notifier).state = 0;
+                    ref.read(authProvider.notifier).logout();
+                  },
                   child: const Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [Icon(Icons.logout), SizedBox(width: 8), Text('Sign Out')],

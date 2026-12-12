@@ -268,7 +268,9 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
                     prefixIcon: Icon(Icons.email_outlined),
                   ),
                   validator: (v) {
-                    if (v == null || !v.contains('@') || !v.contains('.')) {
+                    final s = v?.trim() ?? '';
+                    final emailRe = RegExp(r'^[^\s@]+@[^\s@.]+\.[^\s@.]+(\.[^\s@.]+)*$');
+                    if (!emailRe.hasMatch(s) || s.contains('..')) {
                       return 'Enter a valid email address';
                     }
                     return null;

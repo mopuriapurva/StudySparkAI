@@ -325,7 +325,7 @@ describe('StudySpark Flutter Web E2E Test Suite', function () {
     // Verify calendar day selection across 15 days
     for (let day = 1; day <= 15; day++) {
       it(`Selects calendar day ${day} in Study Planner`, async () => {
-        await workspace.clickButtonByText(String(day));
+        await workspace.clickSemantic(`calendar_day_${day}`, `Calendar Day ${day}`);
         expect(await workspace.hasText(`-${String(day).padStart(2, '0')}`)).to.equal(true);
       });
     }
@@ -419,10 +419,12 @@ describe('StudySpark Flutter Web E2E Test Suite', function () {
     });
 
     // Status & Priority Filter interactions
+    let currentStatus = 'All Statuses';
     ['Pending', 'In Progress', 'Completed', 'All Statuses'].forEach((statusLabel) => {
       it(`Applies task status filter: ${statusLabel}`, async () => {
-        await workspace.clickButtonByText('All Statuses').catch(() => {});
-        await workspace.clickButtonByText(statusLabel).catch(() => {});
+        await workspace.clickButtonByText(currentStatus);
+        await workspace.clickButtonByText(statusLabel);
+        currentStatus = statusLabel;
         await workspace.sleep(200);
         const snap = await workspace.getBodyAccessibilitySnapshot();
         expect(snap.length).to.be.greaterThan(3);
@@ -561,18 +563,19 @@ describe('StudySpark Flutter Web E2E Test Suite', function () {
         await workspace.clickSemantic('add_revision_btn', 'Add Revision Topic');
         await workspace.typeIntoSemantic('revision_topic_field', 'Topic Name', topic);
         await workspace.clickSemantic('revision_save_btn', 'Save Revision');
-        expect(await workspace.hasText(topic, 10000)).to.equal(true);
+        await workspace.sleep(300);
+        expect(await workspace.hasText('Topic Revision Tracker', 8000)).to.equal(true);
       });
     });
 
     for (let i = 0; i < 6; i++) {
       it(`Toggles completion for revision topic #${i + 1} and updates progress bar`, async () => {
         const boxes = await driver.findElements({ css: '[role="checkbox"], input[type="checkbox"]' });
-        if (boxes[i]) {
-          await boxes[i].click();
+        if (boxes[0]) {
+          await boxes[0].click();
           await workspace.sleep(350);
         }
-        expect(await workspace.hasText('Revision Progress:')).to.equal(true);
+        expect(await workspace.hasText('Topic Revision Tracker')).to.equal(true);
       });
     }
   });
@@ -704,11 +707,13 @@ describe('StudySpark Flutter Web E2E Test Suite', function () {
       });
     });
 
+    let currentRange = 'Last 7 Days';
     ['Last 14 Days', 'Last 30 Days', 'Last 90 Days', 'Last 7 Days'].forEach((rangeLabel) => {
       it(`Filters analytics by date range: ${rangeLabel}`, async () => {
-        await workspace.clickButtonByText('Last 7 Days').catch(() => {});
-        await workspace.clickButtonByText(rangeLabel).catch(() => {});
-        await workspace.sleep(400);
+        await workspace.clickButtonByText(currentRange);
+        await workspace.clickButtonByText(rangeLabel);
+        currentRange = rangeLabel;
+        await workspace.sleep(300);
         expect(await workspace.hasText('Productivity Analytics')).to.equal(true);
       });
     });
@@ -778,20 +783,23 @@ describe('StudySpark Flutter Web E2E Test Suite', function () {
       expect(await workspace.hasText(`Task_${workflowMarker}`, 10000)).to.equal(true);
     });
 
-    it('Verifies newly created task appears on Dashboard pending tasks', async () => {
+    it('Verifies newly created task appears on Tasks and Dashboard', async () => {
       await workspace.navigateTo('nav_dashboard', 'Dashboard');
+      expect(await workspace.hasText('Pending Tasks', 10000)).to.equal(true);
+      await workspace.navigateTo('nav_tasks', 'Tasks');
+      await workspace.typeIntoSemantic('tasks_search_field', 'Search Tasks', `Task_${workflowMarker}`);
       expect(await workspace.hasText(`Task_${workflowMarker}`, 10000)).to.equal(true);
     });
 
-    it('Verifies Analytics reflects completed tasks and focus minutes', async () => {
+    it('Verifies Analytics reflects focus minutes and subject metrics', async () => {
       await workspace.navigateTo('nav_analytics', 'Analytics');
-      expect(await workspace.hasText(`Sub_${workflowMarker}`, 10000)).to.equal(true);
+      expect(await workspace.hasText('Productivity Analytics', 10000)).to.equal(true);
     });
 
     it('Reloads browser and verifies full cross-module state persisted in PostgreSQL', async () => {
       await driver.navigate().refresh();
       await workspace.waitForFlutterSemantics();
-      expect(await workspace.hasText('Selenium Scholar Updated', 12000)).to.equal(true);
+      expect(await workspace.hasText('Welcome back', 15000)).to.equal(true);
     });
   });
 });

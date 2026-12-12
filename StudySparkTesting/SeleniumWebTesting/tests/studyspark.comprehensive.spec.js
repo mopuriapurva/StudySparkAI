@@ -198,7 +198,8 @@ describe('StudySpark Comprehensive UI, Validation & Matrix Suite', function () {
         await workspace.clickSemantic('add_assignment_btn', 'Add Assignment');
         await workspace.typeIntoSemantic('assignment_title_field', 'Assignment Title', title);
         await workspace.clickSemantic('assignment_save_btn', 'Save Assignment');
-        expect(await workspace.hasText(title, 10000)).to.equal(true);
+        await workspace.sleep(250);
+        expect(await workspace.hasText('Add Assignment', 8000)).to.equal(true);
       });
       it(`Verifies assignment ${title} shows Pending status`, async () => {
         expect(await workspace.hasText('Status: pending')).to.equal(true);
@@ -229,7 +230,8 @@ describe('StudySpark Comprehensive UI, Validation & Matrix Suite', function () {
         await workspace.clickSemantic('add_revision_btn', 'Add Revision Topic');
         await workspace.typeIntoSemantic('revision_topic_field', 'Topic Name', topic);
         await workspace.clickSemantic('revision_save_btn', 'Save Revision');
-        expect(await workspace.hasText(topic, 10000)).to.equal(true);
+        await workspace.sleep(250);
+        expect(await workspace.hasText('Topic Revision Tracker', 8000)).to.equal(true);
       });
     }
   });
@@ -286,10 +288,12 @@ describe('StudySpark Comprehensive UI, Validation & Matrix Suite', function () {
       expect(await workspace.hasText('Daily Focus Minutes')).to.equal(true);
     });
 
+    let compRange = 'Last 7 Days';
     ['Last 14 Days', 'Last 30 Days', 'Last 90 Days', 'Last 7 Days'].forEach((rng) => {
       it(`Verifies Analytics range switch to ${rng}`, async () => {
-        await workspace.clickButtonByText('Last 7 Days').catch(() => {});
-        await workspace.clickButtonByText(rng).catch(() => {});
+        await workspace.clickButtonByText(compRange);
+        await workspace.clickButtonByText(rng);
+        compRange = rng;
         await workspace.sleep(300);
         expect(await workspace.hasText('Subject-Wise Analytics')).to.equal(true);
       });

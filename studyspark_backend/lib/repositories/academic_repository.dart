@@ -354,6 +354,7 @@ class AcademicRepository {
     DateTime? dueDate,
     required int estimatedMinutes,
   }) async {
+    final completedAt = status == 'completed' ? DateTime.now().toUtc() : null;
     final row = await db.queryOne(
       '''
       INSERT INTO tasks (
@@ -361,9 +362,8 @@ class AcademicRepository {
         status, due_date, estimated_minutes, completed_at
       )
       VALUES (
-        @userId::uuid, @subjectId::uuid, @title, @description, @category, @priority,
-        @status, @dueDate, @estimatedMinutes,
-        CASE WHEN @status = 'completed' THEN NOW() ELSE NULL END
+        @userId::uuid, @subjectId::uuid, @title::text, @description::text, @category::text, @priority::text,
+        @status::text, @dueDate::timestamptz, @estimatedMinutes::int, @completedAt::timestamptz
       )
       RETURNING id
       ''',
@@ -377,6 +377,7 @@ class AcademicRepository {
         'status': status,
         'dueDate': dueDate,
         'estimatedMinutes': estimatedMinutes,
+        'completedAt': completedAt,
       },
     );
     return (await getTask(userId, row!['id'] as String))!;
@@ -396,22 +397,23 @@ class AcademicRepository {
   }) async {
     final existing = await getTask(userId, id);
     if (existing == null) return null;
+    final DateTime? completedAt = status == 'completed'
+        ? (existing['completed_at'] != null
+            ? DateTime.tryParse(existing['completed_at'].toString())?.toUtc() ?? DateTime.now().toUtc()
+            : DateTime.now().toUtc())
+        : null;
     await db.execute(
       '''
       UPDATE tasks
       SET subject_id = @subjectId::uuid,
-          title = @title,
-          description = @description,
-          category = @category,
-          priority = @priority,
-          status = @status,
-          due_date = @dueDate,
-          estimated_minutes = @estimatedMinutes,
-          completed_at = CASE
-            WHEN @status = 'completed' AND completed_at IS NULL THEN NOW()
-            WHEN @status != 'completed' THEN NULL
-            ELSE completed_at
-          END,
+          title = @title::text,
+          description = @description::text,
+          category = @category::text,
+          priority = @priority::text,
+          status = @status::text,
+          due_date = @dueDate::timestamptz,
+          estimated_minutes = @estimatedMinutes::int,
+          completed_at = @completedAt::timestamptz,
           updated_at = NOW()
       WHERE id = @id::uuid AND user_id = @userId::uuid
       ''',
@@ -426,6 +428,7 @@ class AcademicRepository {
         'status': status,
         'dueDate': dueDate,
         'estimatedMinutes': estimatedMinutes,
+        'completedAt': completedAt,
       },
     );
     return getTask(userId, id);
@@ -433,11 +436,12 @@ class AcademicRepository {
 
   Future<Map<String, dynamic>?> toggleTaskComplete(String userId, String id, bool completed) async {
     final status = completed ? 'completed' : 'pending';
+    final completedAt = completed ? DateTime.now().toUtc() : null;
     final row = await db.queryOne(
       '''
       UPDATE tasks
-      SET status = @status,
-          completed_at = CASE WHEN @completed THEN NOW() ELSE NULL END,
+      SET status = @status::text,
+          completed_at = @completedAt::timestamptz,
           updated_at = NOW()
       WHERE id = @id::uuid AND user_id = @userId::uuid
       RETURNING id
@@ -446,7 +450,7 @@ class AcademicRepository {
         'id': id,
         'userId': userId,
         'status': status,
-        'completed': completed,
+        'completedAt': completedAt,
       },
     );
     if (row == null) return null;
@@ -513,6 +517,7 @@ class AcademicRepository {
     required String submissionLink,
     required double gradeWeight,
   }) async {
+    final submittedAt = (status == 'submitted' || status == 'completed') ? DateTime.now().toUtc() : null;
     final row = await db.queryOne(
       '''
       INSERT INTO assignments (
@@ -520,9 +525,8 @@ class AcademicRepository {
         due_date, submission_link, grade_weight, submitted_at
       )
       VALUES (
-        @userId::uuid, @subjectId::uuid, @title, @description, @priority, @status,
-        @dueDate, @submissionLink, @gradeWeight,
-        CASE WHEN @status IN ('submitted', 'completed') THEN NOW() ELSE NULL END
+        @userId::uuid, @subjectId::uuid, @title::text, @description::text, @priority::text, @status::text,
+        @dueDate::timestamptz, @submissionLink::text, @gradeWeight::float8, @submittedAt::timestamptz
       )
       RETURNING id
       ''',
@@ -536,6 +540,7 @@ class AcademicRepository {
         'dueDate': dueDate,
         'submissionLink': submissionLink,
         'gradeWeight': gradeWeight,
+        'submittedAt': submittedAt,
       },
     );
     return (await getAssignment(userId, row!['id'] as String))!;
@@ -553,22 +558,26 @@ class AcademicRepository {
     required String submissionLink,
     required double gradeWeight,
   }) async {
+    final existing = await getAssignment(userId, id);
+    if (existing == null) return null;
+    final isDone = status == 'submitted' || status == 'completed';
+    final DateTime? submittedAt = isDone
+        ? (existing['submitted_at'] != null
+            ? DateTime.tryParse(existing['submitted_at'].toString())?.toUtc() ?? DateTime.now().toUtc()
+            : DateTime.now().toUtc())
+        : null;
     final row = await db.queryOne(
       '''
       UPDATE assignments
       SET subject_id = @subjectId::uuid,
-          title = @title,
-          description = @description,
-          priority = @priority,
-          status = @status,
-          due_date = @dueDate,
-          submission_link = @submissionLink,
-          grade_weight = @gradeWeight,
-          submitted_at = CASE
-            WHEN @status IN ('submitted', 'completed') AND submitted_at IS NULL THEN NOW()
-            WHEN @status IN ('pending', 'in_progress') THEN NULL
-            ELSE submitted_at
-          END,
+          title = @title::text,
+          description = @description::text,
+          priority = @priority::text,
+          status = @status::text,
+          due_date = @dueDate::timestamptz,
+          submission_link = @submissionLink::text,
+          grade_weight = @gradeWeight::float8,
+          submitted_at = @submittedAt::timestamptz,
           updated_at = NOW()
       WHERE id = @id::uuid AND user_id = @userId::uuid
       RETURNING id
@@ -584,6 +593,7 @@ class AcademicRepository {
         'dueDate': dueDate,
         'submissionLink': submissionLink,
         'gradeWeight': gradeWeight,
+        'submittedAt': submittedAt,
       },
     );
     if (row == null) return null;

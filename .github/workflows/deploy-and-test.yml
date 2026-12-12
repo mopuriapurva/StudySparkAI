@@ -1,0 +1,205 @@
+name: StudySpark CI/CD Deploy to GitHub Pages & Live E2E Test
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-and-e2e"
+  cancel-in-progress: false
+
+env:
+  BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+  HEADLESS: "true"
+  PASS_THRESHOLD_PCT: "95"
+
+jobs:
+  # ============================================================================
+  # STAGE 1-4: Checkout, Static Analysis, Unit Tests & Build Flutter Web
+  # ============================================================================
+  build-and-analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Stage 1 - Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Stage 2 - Setup Flutter & Dart SDK
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Stage 2b - Install Dart Backend Dependencies
+        working-directory: studyspark_backend
+        run: dart pub get
+
+      - name: Stage 3 - Static Analysis & Backend Unit Tests
+        working-directory: studyspark_backend
+        run: |
+          dart analyze
+          dart test
+
+      - name: Stage 4 - Flutter Analyze, Unit/Widget Tests & Web Build
+        working-directory: studyspark_flutter
+        run: |
+          flutter pub get
+          flutter analyze --no-fatal-infos
+          flutter test
+          flutter build web --release --base-href "/${{ github.event.repository.name }}/"
+
+      - name: Stage 5a - Configure GitHub Pages
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+
+      - name: Stage 5b - Upload GitHub Pages Artifact
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: studyspark_flutter/build/web
+
+  # ============================================================================
+  # STAGE 5c: Deploy to GitHub Pages
+  # ============================================================================
+  deploy-pages:
+    needs: build-and-analyze
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy Flutter Web to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  # ============================================================================
+  # STAGE 6-13: Wait, Verify Deployment, Live Selenium E2E, Reports & Artifacts
+  # ============================================================================
+  live-e2e-testing:
+    needs: [build-and-analyze, deploy-pages]
+    if: always() && needs.build-and-analyze.result == 'success'
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: studyspark
+          POSTGRES_USER: studyspark_user
+          POSTGRES_PASSWORD: studyspark_ci_password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter/Dart & Node.js & Chrome
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Chrome for Selenium
+        uses: browser-actions/setup-chrome@v1
+
+      - name: Start StudySpark Dart Backend for Live API Connectivity
+        working-directory: studyspark_backend
+        env:
+          DB_HOST: localhost
+          DB_PORT: 5432
+          DB_NAME: studyspark
+          DB_USER: studyspark_user
+          DB_PASSWORD: studyspark_ci_password
+          JWT_SECRET: ci-access-secret-key-min-32-characters-long
+          JWT_REFRESH_SECRET: ci-refresh-secret-key-min-32-characters-long
+          SERVER_PORT: 8080
+          CORS_ORIGIN: "*"
+          AI_PROVIDER: none
+        run: |
+          dart pub get
+          nohup dart run bin/server.dart > backend-ci.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:8080/api/health; then
+              echo "Backend healthy!"
+              break
+            fi
+            sleep 1
+          done
+
+      - name: Install Automation Dependencies
+        working-directory: automation
+        run: npm ci || npm install
+
+      - name: Install Selenium-Tests Dependencies
+        working-directory: selenium-tests
+        run: npm ci || npm install
+
+      - name: Stage 6 & 7 - Wait & Verify Live GitHub Pages Deployment
+        working-directory: automation
+        env:
+          BASE_URL: ${{ needs.deploy-pages.outputs.page_url || env.BASE_URL }}
+        run: |
+          for i in $(seq 1 12); do
+            if node utils/verifyDeployment.js; then
+              exit 0
+            fi
+            echo "Waiting for GitHub Pages propagation ($i/12)..."
+            sleep 10
+          done
+          exit 1
+
+      - name: Stage 8 & 9 & 10 - Execute Live Selenium E2E Tests & Generate Reports
+        id: e2e
+        working-directory: automation
+        env:
+          BASE_URL: ${{ needs.deploy-pages.outputs.page_url || env.BASE_URL }}
+          HEADLESS: "true"
+        run: node run.js
+
+      - name: Run Login & Web E2E Suite (selenium-tests/tests/login-tests.js)
+        if: always()
+        working-directory: selenium-tests
+        env:
+          BASE_URL: ${{ needs.deploy-pages.outputs.page_url || env.BASE_URL }}
+          TEST_HEADLESS: "true"
+        run: node tests/login-tests.js
+
+      - name: Stage 11 - Upload Test Results & Evidence Artifacts (30-Day Retention)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: studyspark-live-e2e-results-${{ github.run_number }}
+          path: |
+            Test Results/
+            selenium-tests/selenium-web-test-report.xlsx
+            studyspark_backend/backend-ci.log
+          retention-days: 30
+
+      - name: Stage 12 - Publish GitHub Actions Execution Summary
+        if: always()
+        run: |
+          if [ -f "Test Results/Summary/summary.md" ]; then
+            cat "Test Results/Summary/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "# Live GitHub Pages E2E Execution Summary" >> "$GITHUB_STEP_SUMMARY"
+            echo "Summary markdown was not generated due to an earlier stage failure." >> "$GITHUB_STEP_SUMMARY"
+          fi

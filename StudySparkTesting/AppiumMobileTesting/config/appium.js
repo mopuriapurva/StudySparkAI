@@ -4,7 +4,7 @@ const fs = require('fs');
 function getAndroidCapabilities() {
   const apkPath = path.resolve(
     __dirname,
-    process.env.ANDROID_APK_PATH || '../../studyspark_flutter/build/app/outputs/flutter-apk/app-debug.apk',
+    '../../../studyspark_flutter/build/app/outputs/flutter-apk/app-debug.apk',
   );
   const deviceName = process.env.ANDROID_DEVICE_NAME || 'emulator-5554';
 

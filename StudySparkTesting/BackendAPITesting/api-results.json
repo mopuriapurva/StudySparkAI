@@ -1,0 +1,342 @@
+{
+  "suite": "Backend API Testing",
+  "startTime": "2026-12-11T15:26:02.983Z",
+  "endTime": "2026-12-11T15:26:07.926Z",
+  "durationMs": 4943,
+  "total": 33,
+  "passed": 33,
+  "failed": 0,
+  "skipped": 0,
+  "results": [
+    {
+      "id": "API-001",
+      "title": "GET /api/health returns healthy database connection",
+      "module": "Health & Documentation",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 84,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:03.434Z"
+    },
+    {
+      "id": "API-002",
+      "title": "GET /api/docs returns API endpoint inventory",
+      "module": "Health & Documentation",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 10,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:03.446Z"
+    },
+    {
+      "id": "API-003",
+      "title": "Unknown route returns 404 JSON error",
+      "module": "Health & Documentation",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 6,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:03.454Z"
+    },
+    {
+      "id": "API-004",
+      "title": "Rejects registration with weak password (422)",
+      "module": "Authentication & Security",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 29,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:03.483Z"
+    },
+    {
+      "id": "API-005",
+      "title": "Rejects registration with invalid email (422)",
+      "module": "Authentication & Security",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 11,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:03.495Z"
+    },
+    {
+      "id": "API-006",
+      "title": "Registers User A and returns JWT access + refresh tokens",
+      "module": "Authentication & Security",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 194,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:03.689Z"
+    },
+    {
+      "id": "API-007",
+      "title": "Rejects duplicate email registration (409)",
+      "module": "Authentication & Security",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 21,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:03.710Z"
+    },
+    {
+      "id": "API-008",
+      "title": "Registers User B for isolation testing",
+      "module": "Authentication & Security",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 158,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:03.868Z"
+    },
+    {
+      "id": "API-009",
+      "title": "Rejects login with wrong password (401)",
+      "module": "Authentication & Security",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 79,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:03.947Z"
+    },
+    {
+      "id": "API-010",
+      "title": "Logs in User A with valid credentials",
+      "module": "Authentication & Security",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 82,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.030Z"
+    },
+    {
+      "id": "API-011",
+      "title": "Rejects protected endpoint without Authorization header (401)",
+      "module": "Authentication & Security",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 8,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.038Z"
+    },
+    {
+      "id": "API-012",
+      "title": "Rejects protected endpoint with tampered token (401)",
+      "module": "Authentication & Security",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 14,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.052Z"
+    },
+    {
+      "id": "API-013",
+      "title": "GET /api/auth/me returns authenticated user profile",
+      "module": "Authentication & Security",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 14,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.067Z"
+    },
+    {
+      "id": "API-014",
+      "title": "Rotates refresh token and revokes old refresh token",
+      "module": "Authentication & Security",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 35,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.102Z"
+    },
+    {
+      "id": "API-015",
+      "title": "Supports forgot-password and reset-password flow",
+      "module": "Authentication & Security",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 247,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.349Z"
+    },
+    {
+      "id": "API-016",
+      "title": "Creates a subject in PostgreSQL",
+      "module": "Subjects & Study Planning",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 18,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.367Z"
+    },
+    {
+      "id": "API-017",
+      "title": "Rejects duplicate subject name for same user (409)",
+      "module": "Subjects & Study Planning",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 20,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.387Z"
+    },
+    {
+      "id": "API-018",
+      "title": "Creates and updates a study plan block",
+      "module": "Subjects & Study Planning",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 68,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.456Z"
+    },
+    {
+      "id": "API-019",
+      "title": "Auto-generates daily study schedule from available hours",
+      "module": "Subjects & Study Planning",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 49,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.506Z"
+    },
+    {
+      "id": "API-020",
+      "title": "Creates a task and verifies persistence",
+      "module": "Tasks CRUD, Filtering & Data Isolation",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 26,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.532Z"
+    },
+    {
+      "id": "API-021",
+      "title": "Searches and filters tasks accurately",
+      "module": "Tasks CRUD, Filtering & Data Isolation",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 19,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.552Z"
+    },
+    {
+      "id": "API-022",
+      "title": "Enforces user data isolation: User B cannot view or delete User A task",
+      "module": "Tasks CRUD, Filtering & Data Isolation",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 27,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.579Z"
+    },
+    {
+      "id": "API-023",
+      "title": "Rejects malformed UUID parameter (400)",
+      "module": "Tasks CRUD, Filtering & Data Isolation",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 7,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.586Z"
+    },
+    {
+      "id": "API-024",
+      "title": "Toggles task completion status",
+      "module": "Tasks CRUD, Filtering & Data Isolation",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 45,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.632Z"
+    },
+    {
+      "id": "API-025",
+      "title": "Creates and submits an assignment",
+      "module": "Assignments, Examinations & Revision",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 53,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.686Z"
+    },
+    {
+      "id": "API-026",
+      "title": "Creates examination and linked revision topic",
+      "module": "Assignments, Examinations & Revision",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 88,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.775Z"
+    },
+    {
+      "id": "API-027",
+      "title": "Logs focus session and updates stats",
+      "module": "Focus Tracking, Dashboard, Analytics & AI",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 60,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.836Z"
+    },
+    {
+      "id": "API-028",
+      "title": "GET /api/dashboard returns unified productivity summary",
+      "module": "Focus Tracking, Dashboard, Analytics & AI",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 59,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.895Z"
+    },
+    {
+      "id": "API-029",
+      "title": "GET /api/analytics returns 7d and 30d analytics",
+      "module": "Focus Tracking, Dashboard, Analytics & AI",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 55,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:04.951Z"
+    },
+    {
+      "id": "API-030",
+      "title": "AI Assistance endpoints work and honestly disclose fallback mode if unconfigured",
+      "module": "Focus Tracking, Dashboard, Analytics & AI",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 2830,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:07.782Z"
+    },
+    {
+      "id": "API-031",
+      "title": "Updates profile and settings",
+      "module": "Profile, Settings, Notifications & Cleanup",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 27,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:07.809Z"
+    },
+    {
+      "id": "API-032",
+      "title": "Creates, reads, and deletes notification",
+      "module": "Profile, Settings, Notifications & Cleanup",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 40,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:07.849Z"
+    },
+    {
+      "id": "API-033",
+      "title": "Deletes created entities and logs out cleanly",
+      "module": "Profile, Settings, Notifications & Cleanup",
+      "category": "REST API",
+      "status": "PASSED",
+      "durationMs": 75,
+      "error": "",
+      "timestamp": "2026-12-11T15:26:07.924Z"
+    }
+  ]
+}

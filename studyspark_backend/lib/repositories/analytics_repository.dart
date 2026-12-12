@@ -30,6 +30,7 @@ class AnalyticsRepository {
     required String status,
     required String notes,
   }) async {
+    final endedAt = (status == 'completed' || status == 'cancelled') ? DateTime.now().toUtc() : null;
     final row = await db.queryOne(
       '''
       INSERT INTO focus_sessions (
@@ -37,9 +38,8 @@ class AnalyticsRepository {
         break_minutes, status, notes, started_at, ended_at
       )
       VALUES (
-        @userId::uuid, @subjectId::uuid, @taskId::uuid, @mode, @plannedMinutes,
-        @completedMinutes, @breakMinutes, @status, @notes, NOW(),
-        CASE WHEN @status IN ('completed', 'cancelled') THEN NOW() ELSE NULL END
+        @userId::uuid, @subjectId::uuid, @taskId::uuid, @mode::text, @plannedMinutes::int,
+        @completedMinutes::int, @breakMinutes::int, @status::text, @notes::text, NOW(), @endedAt::timestamptz
       )
       RETURNING *
       ''',
@@ -53,6 +53,7 @@ class AnalyticsRepository {
         'breakMinutes': breakMinutes,
         'status': status,
         'notes': notes,
+        'endedAt': endedAt,
       },
     );
     if (completedMinutes > 0) {
@@ -75,14 +76,19 @@ class AnalyticsRepository {
     if (existing == null) return null;
     final prevMinutes = (existing['completed_minutes'] as int?) ?? 0;
     final delta = (completedMinutes - prevMinutes).clamp(0, 10000);
+    final DateTime? endedAt = (status == 'completed' || status == 'cancelled')
+        ? (existing['ended_at'] != null
+            ? DateTime.tryParse(existing['ended_at'].toString())?.toUtc() ?? DateTime.now().toUtc()
+            : DateTime.now().toUtc())
+        : null;
 
     final updated = await db.queryOne(
       '''
       UPDATE focus_sessions
-      SET completed_minutes = @completedMinutes,
-          status = @status,
-          notes = @notes,
-          ended_at = CASE WHEN @status IN ('completed', 'cancelled') THEN COALESCE(ended_at, NOW()) ELSE ended_at END
+      SET completed_minutes = @completedMinutes::int,
+          status = @status::text,
+          notes = @notes::text,
+          ended_at = @endedAt::timestamptz
       WHERE id = @id::uuid AND user_id = @userId::uuid
       RETURNING *
       ''',
@@ -92,6 +98,7 @@ class AnalyticsRepository {
         'completedMinutes': completedMinutes,
         'status': status,
         'notes': notes,
+        'endedAt': endedAt,
       },
     );
     if (delta > 0) {
@@ -129,8 +136,8 @@ class AnalyticsRepository {
         user_id, record_date, study_minutes, tasks_completed, focus_sessions_count, streak_days, productivity_score
       )
       VALUES (
-        @userId::uuid, CURRENT_DATE, @studyMin, @tasksDone, @focusCount, @streak,
-        LEAST(100, (@studyMin * 0.4 + @tasksDone * 12 + @focusCount * 8))
+        @userId::uuid, CURRENT_DATE, @studyMin::int, @tasksDone::int, @focusCount::int, @streak::int,
+        LEAST(100, (@studyMin::int * 0.4 + @tasksDone::int * 12 + @focusCount::int * 8))
       )
       ON CONFLICT (user_id, record_date) DO UPDATE SET
         study_minutes = productivity_records.study_minutes + EXCLUDED.study_minutes,

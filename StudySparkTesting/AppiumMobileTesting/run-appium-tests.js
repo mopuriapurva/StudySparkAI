@@ -22,7 +22,7 @@ function checkAdbDevice() {
 async function run() {
   const apkPath = path.resolve(
     __dirname,
-    process.env.ANDROID_APK_PATH || '../../studyspark_flutter/build/app/outputs/flutter-apk/app-debug.apk',
+    '../../studyspark_flutter/build/app/outputs/flutter-apk/app-debug.apk',
   );
   const startTime = new Date();
   const devices = checkAdbDevice();

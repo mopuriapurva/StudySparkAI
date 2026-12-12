@@ -248,6 +248,7 @@ class _StudyPlanningScreenState extends ConsumerState<StudyPlanningScreen>
                     crossAxisCount: 7,
                     mainAxisSpacing: 4,
                     crossAxisSpacing: 4,
+                    childAspectRatio: 2.2,
                   ),
                   itemCount: startOffset + daysInMonth,
                   itemBuilder: (context, idx) {
@@ -257,40 +258,45 @@ class _StudyPlanningScreenState extends ConsumerState<StudyPlanningScreen>
                     final iso = DateFormat('yyyy-MM-dd').format(dt);
                     final isSelected = iso == _selectedDateIso;
                     final hasPlans = plans.any((p) => p.plannedDate == iso);
-                    return InkWell(
-                      borderRadius: BorderRadius.circular(10),
-                      onTap: () => setState(() => _selectedDate = dt),
-                      child: Container(
-                        decoration: BoxDecoration(
-                          color: isSelected
-                              ? AppTheme.primaryIndigo
-                              : hasPlans
-                                  ? AppTheme.primaryIndigo.withValues(alpha: 0.1)
-                                  : null,
-                          borderRadius: BorderRadius.circular(10),
-                        ),
-                        child: Column(
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          children: [
-                            Text(
-                              '$day',
-                              style: TextStyle(
-                                color: isSelected ? Colors.white : null,
-                                fontWeight:
-                                    isSelected || hasPlans ? FontWeight.bold : FontWeight.normal,
-                              ),
-                            ),
-                            if (hasPlans)
-                              Container(
-                                margin: const EdgeInsets.only(top: 2),
-                                width: 6,
-                                height: 6,
-                                decoration: BoxDecoration(
-                                  shape: BoxShape.circle,
-                                  color: isSelected ? Colors.white : AppTheme.secondaryTeal,
+                    return Semantics(
+                      identifier: 'calendar_day_$day',
+                      label: 'Calendar Day $day',
+                      button: true,
+                      child: InkWell(
+                        borderRadius: BorderRadius.circular(10),
+                        onTap: () => setState(() => _selectedDate = dt),
+                        child: Container(
+                          decoration: BoxDecoration(
+                            color: isSelected
+                                ? AppTheme.primaryIndigo
+                                : hasPlans
+                                    ? AppTheme.primaryIndigo.withValues(alpha: 0.1)
+                                    : null,
+                            borderRadius: BorderRadius.circular(10),
+                          ),
+                          child: Column(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: [
+                              Text(
+                                '$day',
+                                style: TextStyle(
+                                  color: isSelected ? Colors.white : null,
+                                  fontWeight:
+                                      isSelected || hasPlans ? FontWeight.bold : FontWeight.normal,
                                 ),
                               ),
-                          ],
+                              if (hasPlans)
+                                Container(
+                                  margin: const EdgeInsets.only(top: 2),
+                                  width: 6,
+                                  height: 6,
+                                  decoration: BoxDecoration(
+                                    shape: BoxShape.circle,
+                                    color: isSelected ? Colors.white : AppTheme.secondaryTeal,
+                                  ),
+                                ),
+                            ],
+                          ),
                         ),
                       ),
                     );

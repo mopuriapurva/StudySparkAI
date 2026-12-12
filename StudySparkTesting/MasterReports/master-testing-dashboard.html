@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>StudySpark Master Testing Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 24px; background: #f1f5f9; color: #0f172a; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .card { background: #fff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 18px; }
+    .val { font-size: 28px; font-weight: 700; color: #4f46e5; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; margin-bottom: 24px; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid #e2e8f0; text-align: left; }
+    th { background: #4f46e5; color: #fff; }
+  </style>
+</head>
+<body>
+  <h1>StudySpark Master QA & Performance Dashboard</h1>
+  <p>Generated: 2026-12-12T03:15:01.972Z</p>
+  <div class="grid">
+    <div class="card"><div><strong>Selenium Web Testing</strong></div><div class="val">549/575</div><div>Status: COMPLETED_WITH_FAILURES | Failed: 26 | Blocked: 0</div></div><div class="card"><div><strong>Appium Mobile Testing</strong></div><div class="val">0/320</div><div>Status: BLOCKED | Failed: 0 | Blocked: 320</div></div><div class="card"><div><strong>Backend API Testing</strong></div><div class="val">33/33</div><div>Status: PASSED | Failed: 0 | Blocked: 0</div></div>
+    <div class="card"><div><strong>k6 Load Test (100 VUs / 1m)</strong></div><div class="val">137.6 req/s</div><div>p95: 2030.0 ms</div></div>
+  </div>
+  <div class="card" style="max-width:720px;margin-bottom:24px;"><canvas id="masterChart"></canvas></div>
+  <table>
+    <thead><tr><th>Suite</th><th>Status</th><th>Total</th><th>Passed</th><th>Failed</th><th>Blocked/Skipped</th><th>Duration (s)</th></tr></thead>
+    <tbody><tr><td>Selenium Web Testing</td><td>COMPLETED_WITH_FAILURES</td><td>575</td><td>549</td><td>26</td><td>0</td><td>1073.77</td></tr><tr><td>Appium Mobile Testing</td><td>BLOCKED</td><td>320</td><td>0</td><td>0</td><td>320</td><td>0</td></tr><tr><td>Backend API Testing</td><td>PASSED</td><td>33</td><td>33</td><td>0</td><td>0</td><td>4.94</td></tr></tbody>
+  </table>
+  <script>
+    new Chart(document.getElementById('masterChart'), {
+      type: 'bar',
+      data: {
+        labels: ["Selenium Web Testing","Appium Mobile Testing","Backend API Testing"],
+        datasets: [
+          { label: 'Passed', data: [549,0,33], backgroundColor: '#10b981' },
+          { label: 'Failed', data: [26,0,0], backgroundColor: '#ef4444' },
+          { label: 'Blocked/Skipped', data: [0,320,0], backgroundColor: '#f59e0b' }
+        ]
+      }
+    });
+  </script>
+</body>
+</html>

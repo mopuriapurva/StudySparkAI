@@ -1,0 +1,16 @@
+{
+  "name": "studyspark-cicd-automation",
+  "version": "1.0.0",
+  "description": "CI/CD Live GitHub Pages Selenium WebDriver Framework (470+ tests) + Excel/HTML Reporting",
+  "scripts": {
+    "test": "node run.js",
+    "verify-deploy": "node utils/verifyDeployment.js"
+  },
+  "dependencies": {
+    "chai": "^4.5.0",
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "mocha": "^10.8.2",
+    "selenium-webdriver": "^4.27.0"
+  }
+}

@@ -60,7 +60,11 @@ class BasePage {
     return this.retry(async () => {
       const el = await this.findByIdentifierOrLabel(id, label);
       await this.driver.executeScript('arguments[0].scrollIntoView({block:"center"});', el);
-      await el.click();
+      try {
+        await el.click();
+      } catch (_) {
+        await this.driver.actions({ async: true }).move({ origin: el }).click().perform();
+      }
       await this.sleep(250);
     });
   }
@@ -68,36 +72,49 @@ class BasePage {
   async typeIntoSemantic(id, label, text, clearFirst = true) {
     return this.retry(async () => {
       const container = await this.findByIdentifierOrLabel(id, label);
-      const tag = (await container.getTagName()).toLowerCase();
-      let input = container;
-      if (tag !== 'input' && tag !== 'textarea') {
-        const nested = await container.findElements(By.css('input, textarea'));
-        if (nested.length > 0) input = nested[0];
+      await this.driver.executeScript('arguments[0].scrollIntoView({block:"center"});', container);
+      await this.driver.actions({ async: true }).move({ origin: container }).click().perform();
+      await this.sleep(120);
+      let active = await this.driver.switchTo().activeElement();
+      const activeTag = (await active.getTagName()).toLowerCase();
+      if (activeTag !== 'input' && activeTag !== 'textarea') {
+        const enabledInputs = await this.driver.findElements(
+          By.css('input:not([disabled]), textarea:not([disabled])'),
+        );
+        if (enabledInputs.length > 0) {
+          active = enabledInputs[enabledInputs.length - 1];
+        }
       }
-      await this.driver.executeScript('arguments[0].scrollIntoView({block:"center"});', input);
-      await input.click();
       if (clearFirst) {
-        await input.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE);
+        await active.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE);
+        if (text === '') {
+          // Ensure Flutter Web TextField.onChanged fires when clearing to empty string
+          await active.sendKeys(' ', Key.BACK_SPACE);
+        }
       }
       if (text !== '') {
-        await input.sendKeys(text);
+        await active.sendKeys(text);
       }
       await this.sleep(150);
     });
   }
 
-  async clickButtonByText(text, timeout = 10000) {
+  async clickButtonByText(text, timeout = 4000) {
     return this.retry(async () => {
       const el = await this.driver.wait(async () => {
         const matches = await this.driver.findElements(
-          By.xpath(`//*[(@role='button' or self::button or self::flt-semantics) and (contains(@aria-label, "${text}") or contains(normalize-space(.), "${text}"))]`),
+          By.xpath(`//*[(@role='button' or @role='tab' or @role='menuitem' or self::button or self::flt-semantics) and (contains(@aria-label, "${text}") or contains(normalize-space(.), "${text}"))]`),
         );
         return matches.length > 0 ? matches[0] : null;
       }, timeout, `Button with text "${text}" not found`);
       await this.driver.executeScript('arguments[0].scrollIntoView({block:"center"});', el);
-      await el.click();
-      await this.sleep(250);
-    });
+      try {
+        await el.click();
+      } catch (_) {
+        await this.driver.actions({ async: true }).move({ origin: el }).click().perform();
+      }
+      await this.sleep(200);
+    }, 2, 200);
   }
 
   async hasText(text, timeout = 8000) {

@@ -1,0 +1,3215 @@
+{
+  "suite": "Appium Mobile Testing",
+  "apkPath": "C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk",
+  "deviceName": "emulator-5554",
+  "executionStatus": "BLOCKED",
+  "blocker": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+  "startTime": "2026-12-11T15:50:34.820Z",
+  "endTime": "2026-12-11T15:50:36.995Z",
+  "total": 320,
+  "passed": 0,
+  "failed": 0,
+  "skipped": 320,
+  "results": [
+    {
+      "id": "APP-0001",
+      "module": "App Launch & Auth",
+      "category": "Mobile Launch",
+      "title": "Installs StudySpark Android APK cleanly via UiAutomator2",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0002",
+      "module": "App Launch & Auth",
+      "category": "Mobile Launch",
+      "title": "Launches MainActivity without crash",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0003",
+      "module": "App Launch & Auth",
+      "category": "Mobile Launch",
+      "title": "Verifies StudySpark brand title on initial screen",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0004",
+      "module": "App Launch & Auth",
+      "category": "Mobile Launch",
+      "title": "Verifies Email Address accessibility label is present",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0005",
+      "module": "App Launch & Auth",
+      "category": "Mobile Launch",
+      "title": "Verifies Password accessibility label is present",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0006",
+      "module": "App Launch & Auth",
+      "category": "Mobile Launch",
+      "title": "Verifies Sign In button is clickable",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0007",
+      "module": "App Launch & Auth",
+      "category": "Mobile Launch",
+      "title": "Verifies Server URL configuration button opens dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0008",
+      "module": "App Launch & Auth",
+      "category": "Mobile Launch",
+      "title": "Verifies Forgot Password link navigates to reset screen",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0009",
+      "module": "App Launch & Auth",
+      "category": "Mobile Launch",
+      "title": "Verifies Create Account toggle switches to registration form",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0010",
+      "module": "App Launch & Auth",
+      "category": "Mobile Launch",
+      "title": "Verifies portrait orientation layout integrity",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0011",
+      "module": "App Launch & Auth",
+      "category": "Mobile Launch",
+      "title": "Verifies landscape orientation layout integrity",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0012",
+      "module": "App Launch & Auth",
+      "category": "Mobile Launch",
+      "title": "Verifies network permission declared in manifest",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0013",
+      "module": "App Launch & Auth",
+      "category": "Mobile Launch",
+      "title": "Verifies offline/unreachable server shows friendly error message",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0014",
+      "module": "App Launch & Auth",
+      "category": "Mobile Launch",
+      "title": "Verifies empty login email validation error message",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0015",
+      "module": "App Launch & Auth",
+      "category": "Mobile Launch",
+      "title": "Verifies empty login password validation error message",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0016",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects malformed email input case #1",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0017",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects malformed email input case #2",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0018",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects malformed email input case #3",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0019",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects malformed email input case #4",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0020",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects malformed email input case #5",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0021",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects malformed email input case #6",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0022",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects malformed email input case #7",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0023",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects malformed email input case #8",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0024",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects malformed email input case #9",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0025",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects malformed email input case #10",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0026",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects malformed email input case #11",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0027",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects malformed email input case #12",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0028",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects malformed email input case #13",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0029",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects malformed email input case #14",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0030",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects malformed email input case #15",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0031",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects weak registration password case #1",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0032",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects weak registration password case #2",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0033",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects weak registration password case #3",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0034",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects weak registration password case #4",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0035",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects weak registration password case #5",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0036",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects weak registration password case #6",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0037",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects weak registration password case #7",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0038",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects weak registration password case #8",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0039",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects weak registration password case #9",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0040",
+      "module": "App Launch & Auth",
+      "category": "Validation",
+      "title": "Rejects weak registration password case #10",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0041",
+      "module": "App Launch & Auth",
+      "category": "Authentication",
+      "title": "Registers new student account on Android APK",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0042",
+      "module": "App Launch & Auth",
+      "category": "Authentication",
+      "title": "Persists JWT session across Android app background/foreground switch",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0043",
+      "module": "App Launch & Auth",
+      "category": "Authentication",
+      "title": "Logs out from Profile & Settings screen",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0044",
+      "module": "App Launch & Auth",
+      "category": "Authentication",
+      "title": "Logs back in with registered student credentials",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0045",
+      "module": "App Launch & Auth",
+      "category": "Authentication",
+      "title": "Requests forgot password reset code",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0046",
+      "module": "App Launch & Auth",
+      "category": "Authentication",
+      "title": "Resets password with valid reset code",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0047",
+      "module": "App Launch & Auth",
+      "category": "Authentication",
+      "title": "Verifies cross-platform task created on Web appears on Android",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0048",
+      "module": "App Launch & Auth",
+      "category": "Authentication",
+      "title": "Creates task on Android and verifies synchronization to backend",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0049",
+      "module": "App Launch & Auth",
+      "category": "Authentication",
+      "title": "Handles simulated airplane mode / offline error banner gracefully",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0050",
+      "module": "App Launch & Auth",
+      "category": "Authentication",
+      "title": "Recovers automatically when network connectivity returns",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0051",
+      "module": "App Launch & Auth",
+      "category": "Authentication",
+      "title": "Verifies Android back button behavior inside dialogs",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0052",
+      "module": "App Launch & Auth",
+      "category": "Authentication",
+      "title": "Verifies keyboard resize behavior on Auth form inputs",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0053",
+      "module": "App Launch & Auth",
+      "category": "Authentication",
+      "title": "Verifies password visibility toggle icon works",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0054",
+      "module": "App Launch & Auth",
+      "category": "Authentication",
+      "title": "Verifies university and major optional fields accept text",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0055",
+      "module": "App Launch & Auth",
+      "category": "Authentication",
+      "title": "Verifies academic level dropdown selection works on touch",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0056",
+      "module": "Dashboard & Navigation",
+      "category": "UI Functional",
+      "title": "Renders Dashboard welcome greeting with user name",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0057",
+      "module": "Dashboard & Navigation",
+      "category": "UI Functional",
+      "title": "Displays Daily Study Hours KPI card",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0058",
+      "module": "Dashboard & Navigation",
+      "category": "UI Functional",
+      "title": "Displays Weekly Progress KPI card",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0059",
+      "module": "Dashboard & Navigation",
+      "category": "UI Functional",
+      "title": "Displays Task Completion KPI card",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0060",
+      "module": "Dashboard & Navigation",
+      "category": "UI Functional",
+      "title": "Displays Study Streak KPI card",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0061",
+      "module": "Dashboard & Navigation",
+      "category": "UI Functional",
+      "title": "Displays Quick Action Tasks button",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0062",
+      "module": "Dashboard & Navigation",
+      "category": "UI Functional",
+      "title": "Displays Quick Action Focus Timer button",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0063",
+      "module": "Dashboard & Navigation",
+      "category": "UI Functional",
+      "title": "Displays Quick Action AI Assistant button",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0064",
+      "module": "Dashboard & Navigation",
+      "category": "UI Functional",
+      "title": "Scrolls smoothly to Recent Activity card",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0065",
+      "module": "Dashboard & Navigation",
+      "category": "UI Functional",
+      "title": "Pull-to-refresh reloads live PostgreSQL dashboard data",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0066",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 1: taps \"Home\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0067",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 1: taps \"Plan\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0068",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 1: taps \"Tasks\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0069",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 1: taps \"Work\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0070",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 1: taps \"Exams\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0071",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 2: taps \"Home\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0072",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 2: taps \"Plan\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0073",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 2: taps \"Tasks\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0074",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 2: taps \"Work\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0075",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 2: taps \"Exams\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0076",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 3: taps \"Home\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0077",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 3: taps \"Plan\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0078",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 3: taps \"Tasks\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0079",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 3: taps \"Work\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0080",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 3: taps \"Exams\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0081",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 4: taps \"Home\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0082",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 4: taps \"Plan\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0083",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 4: taps \"Tasks\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0084",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 4: taps \"Work\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0085",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 4: taps \"Exams\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0086",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 5: taps \"Home\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0087",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 5: taps \"Plan\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0088",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 5: taps \"Tasks\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0089",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 5: taps \"Work\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0090",
+      "module": "Dashboard & Navigation",
+      "category": "Navigation",
+      "title": "Bottom nav round 5: taps \"Exams\"",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0091",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates mobile subject #1 via dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0092",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates mobile subject #2 via dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0093",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates mobile subject #3 via dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0094",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates mobile subject #4 via dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0095",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates mobile subject #5 via dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0096",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates mobile subject #6 via dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0097",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates mobile subject #7 via dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0098",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates mobile subject #8 via dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0099",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates mobile subject #9 via dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0100",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates mobile subject #10 via dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0101",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates mobile subject #11 via dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0102",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates mobile subject #12 via dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0103",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates mobile subject #13 via dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0104",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates mobile subject #14 via dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0105",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates mobile subject #15 via dialog",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0106",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates study plan block #1 and verifies calendar marker",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0107",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates study plan block #2 and verifies calendar marker",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0108",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates study plan block #3 and verifies calendar marker",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0109",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates study plan block #4 and verifies calendar marker",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0110",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates study plan block #5 and verifies calendar marker",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0111",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates study plan block #6 and verifies calendar marker",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0112",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates study plan block #7 and verifies calendar marker",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0113",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates study plan block #8 and verifies calendar marker",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0114",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates study plan block #9 and verifies calendar marker",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0115",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates study plan block #10 and verifies calendar marker",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0116",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates study plan block #11 and verifies calendar marker",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0117",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates study plan block #12 and verifies calendar marker",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0118",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates study plan block #13 and verifies calendar marker",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0119",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates study plan block #14 and verifies calendar marker",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0120",
+      "module": "Study Planning",
+      "category": "CRUD",
+      "title": "Creates study plan block #15 and verifies calendar marker",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0121",
+      "module": "Study Planning",
+      "category": "Schedule",
+      "title": "Selects calendar day #1 and verifies daily blocks",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0122",
+      "module": "Study Planning",
+      "category": "Schedule",
+      "title": "Selects calendar day #2 and verifies daily blocks",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0123",
+      "module": "Study Planning",
+      "category": "Schedule",
+      "title": "Selects calendar day #3 and verifies daily blocks",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0124",
+      "module": "Study Planning",
+      "category": "Schedule",
+      "title": "Selects calendar day #4 and verifies daily blocks",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0125",
+      "module": "Study Planning",
+      "category": "Schedule",
+      "title": "Selects calendar day #5 and verifies daily blocks",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0126",
+      "module": "Study Planning",
+      "category": "Schedule",
+      "title": "Selects calendar day #6 and verifies daily blocks",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0127",
+      "module": "Study Planning",
+      "category": "Schedule",
+      "title": "Selects calendar day #7 and verifies daily blocks",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0128",
+      "module": "Study Planning",
+      "category": "Schedule",
+      "title": "Selects calendar day #8 and verifies daily blocks",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0129",
+      "module": "Study Planning",
+      "category": "Schedule",
+      "title": "Selects calendar day #9 and verifies daily blocks",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0130",
+      "module": "Study Planning",
+      "category": "Schedule",
+      "title": "Selects calendar day #10 and verifies daily blocks",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0131",
+      "module": "Study Planning",
+      "category": "Schedule",
+      "title": "Selects calendar day #11 and verifies daily blocks",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0132",
+      "module": "Study Planning",
+      "category": "Schedule",
+      "title": "Selects calendar day #12 and verifies daily blocks",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0133",
+      "module": "Study Planning",
+      "category": "Schedule",
+      "title": "Selects calendar day #13 and verifies daily blocks",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0134",
+      "module": "Study Planning",
+      "category": "Schedule",
+      "title": "Selects calendar day #14 and verifies daily blocks",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0135",
+      "module": "Study Planning",
+      "category": "Schedule",
+      "title": "Selects calendar day #15 and verifies daily blocks",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0136",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #1 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0137",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #2 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0138",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #3 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0139",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #4 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0140",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #5 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0141",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #6 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0142",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #7 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0143",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #8 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0144",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #9 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0145",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #10 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0146",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #11 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0147",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #12 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0148",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #13 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0149",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #14 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0150",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #15 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0151",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #16 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0152",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #17 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0153",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #18 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0154",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #19 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0155",
+      "module": "Task Management",
+      "category": "CRUD",
+      "title": "Creates Android task #20 and verifies list render",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0156",
+      "module": "Task Management",
+      "category": "Search & Filter",
+      "title": "Filters tasks by search keyword #1",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0157",
+      "module": "Task Management",
+      "category": "Search & Filter",
+      "title": "Filters tasks by search keyword #2",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0158",
+      "module": "Task Management",
+      "category": "Search & Filter",
+      "title": "Filters tasks by search keyword #3",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0159",
+      "module": "Task Management",
+      "category": "Search & Filter",
+      "title": "Filters tasks by search keyword #4",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0160",
+      "module": "Task Management",
+      "category": "Search & Filter",
+      "title": "Filters tasks by search keyword #5",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0161",
+      "module": "Task Management",
+      "category": "Search & Filter",
+      "title": "Filters tasks by search keyword #6",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0162",
+      "module": "Task Management",
+      "category": "Search & Filter",
+      "title": "Filters tasks by search keyword #7",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0163",
+      "module": "Task Management",
+      "category": "Search & Filter",
+      "title": "Filters tasks by search keyword #8",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0164",
+      "module": "Task Management",
+      "category": "Search & Filter",
+      "title": "Filters tasks by search keyword #9",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0165",
+      "module": "Task Management",
+      "category": "Search & Filter",
+      "title": "Filters tasks by search keyword #10",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0166",
+      "module": "Task Management",
+      "category": "Search & Filter",
+      "title": "Filters tasks by search keyword #11",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0167",
+      "module": "Task Management",
+      "category": "Search & Filter",
+      "title": "Filters tasks by search keyword #12",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0168",
+      "module": "Task Management",
+      "category": "Search & Filter",
+      "title": "Filters tasks by search keyword #13",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0169",
+      "module": "Task Management",
+      "category": "Search & Filter",
+      "title": "Filters tasks by search keyword #14",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0170",
+      "module": "Task Management",
+      "category": "Search & Filter",
+      "title": "Filters tasks by search keyword #15",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0171",
+      "module": "Task Management",
+      "category": "Completion",
+      "title": "Toggles task completion checkbox #1",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0172",
+      "module": "Task Management",
+      "category": "Completion",
+      "title": "Toggles task completion checkbox #2",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0173",
+      "module": "Task Management",
+      "category": "Completion",
+      "title": "Toggles task completion checkbox #3",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0174",
+      "module": "Task Management",
+      "category": "Completion",
+      "title": "Toggles task completion checkbox #4",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0175",
+      "module": "Task Management",
+      "category": "Completion",
+      "title": "Toggles task completion checkbox #5",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0176",
+      "module": "Task Management",
+      "category": "Completion",
+      "title": "Toggles task completion checkbox #6",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0177",
+      "module": "Task Management",
+      "category": "Completion",
+      "title": "Toggles task completion checkbox #7",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0178",
+      "module": "Task Management",
+      "category": "Completion",
+      "title": "Toggles task completion checkbox #8",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0179",
+      "module": "Task Management",
+      "category": "Completion",
+      "title": "Toggles task completion checkbox #9",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0180",
+      "module": "Task Management",
+      "category": "Completion",
+      "title": "Toggles task completion checkbox #10",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0181",
+      "module": "Task Management",
+      "category": "Delete",
+      "title": "Tests task delete confirmation dialog #1",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0182",
+      "module": "Task Management",
+      "category": "Delete",
+      "title": "Tests task delete confirmation dialog #2",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0183",
+      "module": "Task Management",
+      "category": "Delete",
+      "title": "Tests task delete confirmation dialog #3",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0184",
+      "module": "Task Management",
+      "category": "Delete",
+      "title": "Tests task delete confirmation dialog #4",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0185",
+      "module": "Task Management",
+      "category": "Delete",
+      "title": "Tests task delete confirmation dialog #5",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0186",
+      "module": "Task Management",
+      "category": "Delete",
+      "title": "Tests task delete confirmation dialog #6",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0187",
+      "module": "Task Management",
+      "category": "Delete",
+      "title": "Tests task delete confirmation dialog #7",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0188",
+      "module": "Task Management",
+      "category": "Delete",
+      "title": "Tests task delete confirmation dialog #8",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0189",
+      "module": "Task Management",
+      "category": "Delete",
+      "title": "Tests task delete confirmation dialog #9",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0190",
+      "module": "Task Management",
+      "category": "Delete",
+      "title": "Tests task delete confirmation dialog #10",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0191",
+      "module": "Assignments",
+      "category": "CRUD",
+      "title": "Creates assignment #1 with deadline and grade weight",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0192",
+      "module": "Assignments",
+      "category": "CRUD",
+      "title": "Creates assignment #2 with deadline and grade weight",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0193",
+      "module": "Assignments",
+      "category": "CRUD",
+      "title": "Creates assignment #3 with deadline and grade weight",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0194",
+      "module": "Assignments",
+      "category": "CRUD",
+      "title": "Creates assignment #4 with deadline and grade weight",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0195",
+      "module": "Assignments",
+      "category": "CRUD",
+      "title": "Creates assignment #5 with deadline and grade weight",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0196",
+      "module": "Assignments",
+      "category": "CRUD",
+      "title": "Creates assignment #6 with deadline and grade weight",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0197",
+      "module": "Assignments",
+      "category": "CRUD",
+      "title": "Creates assignment #7 with deadline and grade weight",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0198",
+      "module": "Assignments",
+      "category": "CRUD",
+      "title": "Creates assignment #8 with deadline and grade weight",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0199",
+      "module": "Assignments",
+      "category": "CRUD",
+      "title": "Creates assignment #9 with deadline and grade weight",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0200",
+      "module": "Assignments",
+      "category": "CRUD",
+      "title": "Creates assignment #10 with deadline and grade weight",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0201",
+      "module": "Assignments",
+      "category": "CRUD",
+      "title": "Creates assignment #11 with deadline and grade weight",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0202",
+      "module": "Assignments",
+      "category": "CRUD",
+      "title": "Creates assignment #12 with deadline and grade weight",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0203",
+      "module": "Assignments",
+      "category": "CRUD",
+      "title": "Creates assignment #13 with deadline and grade weight",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0204",
+      "module": "Assignments",
+      "category": "CRUD",
+      "title": "Creates assignment #14 with deadline and grade weight",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0205",
+      "module": "Assignments",
+      "category": "CRUD",
+      "title": "Creates assignment #15 with deadline and grade weight",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0206",
+      "module": "Assignments",
+      "category": "Workflow",
+      "title": "Marks assignment #1 submitted and updates dashboard",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0207",
+      "module": "Assignments",
+      "category": "Workflow",
+      "title": "Marks assignment #2 submitted and updates dashboard",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0208",
+      "module": "Assignments",
+      "category": "Workflow",
+      "title": "Marks assignment #3 submitted and updates dashboard",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0209",
+      "module": "Assignments",
+      "category": "Workflow",
+      "title": "Marks assignment #4 submitted and updates dashboard",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0210",
+      "module": "Assignments",
+      "category": "Workflow",
+      "title": "Marks assignment #5 submitted and updates dashboard",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0211",
+      "module": "Assignments",
+      "category": "Workflow",
+      "title": "Marks assignment #6 submitted and updates dashboard",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0212",
+      "module": "Assignments",
+      "category": "Workflow",
+      "title": "Marks assignment #7 submitted and updates dashboard",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0213",
+      "module": "Assignments",
+      "category": "Workflow",
+      "title": "Marks assignment #8 submitted and updates dashboard",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0214",
+      "module": "Assignments",
+      "category": "Workflow",
+      "title": "Marks assignment #9 submitted and updates dashboard",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0215",
+      "module": "Assignments",
+      "category": "Workflow",
+      "title": "Marks assignment #10 submitted and updates dashboard",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0216",
+      "module": "Assignments",
+      "category": "Workflow",
+      "title": "Marks assignment #11 submitted and updates dashboard",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0217",
+      "module": "Assignments",
+      "category": "Workflow",
+      "title": "Marks assignment #12 submitted and updates dashboard",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0218",
+      "module": "Assignments",
+      "category": "Workflow",
+      "title": "Marks assignment #13 submitted and updates dashboard",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0219",
+      "module": "Assignments",
+      "category": "Workflow",
+      "title": "Marks assignment #14 submitted and updates dashboard",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0220",
+      "module": "Assignments",
+      "category": "Workflow",
+      "title": "Marks assignment #15 submitted and updates dashboard",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0221",
+      "module": "Exams & Revision",
+      "category": "CRUD",
+      "title": "Schedules examination #1 and verifies countdown days",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0222",
+      "module": "Exams & Revision",
+      "category": "CRUD",
+      "title": "Schedules examination #2 and verifies countdown days",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0223",
+      "module": "Exams & Revision",
+      "category": "CRUD",
+      "title": "Schedules examination #3 and verifies countdown days",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0224",
+      "module": "Exams & Revision",
+      "category": "CRUD",
+      "title": "Schedules examination #4 and verifies countdown days",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0225",
+      "module": "Exams & Revision",
+      "category": "CRUD",
+      "title": "Schedules examination #5 and verifies countdown days",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0226",
+      "module": "Exams & Revision",
+      "category": "CRUD",
+      "title": "Schedules examination #6 and verifies countdown days",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0227",
+      "module": "Exams & Revision",
+      "category": "CRUD",
+      "title": "Schedules examination #7 and verifies countdown days",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0228",
+      "module": "Exams & Revision",
+      "category": "CRUD",
+      "title": "Schedules examination #8 and verifies countdown days",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0229",
+      "module": "Exams & Revision",
+      "category": "CRUD",
+      "title": "Schedules examination #9 and verifies countdown days",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0230",
+      "module": "Exams & Revision",
+      "category": "CRUD",
+      "title": "Schedules examination #10 and verifies countdown days",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0231",
+      "module": "Exams & Revision",
+      "category": "CRUD",
+      "title": "Schedules examination #11 and verifies countdown days",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0232",
+      "module": "Exams & Revision",
+      "category": "CRUD",
+      "title": "Schedules examination #12 and verifies countdown days",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0233",
+      "module": "Exams & Revision",
+      "category": "CRUD",
+      "title": "Schedules examination #13 and verifies countdown days",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0234",
+      "module": "Exams & Revision",
+      "category": "CRUD",
+      "title": "Schedules examination #14 and verifies countdown days",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0235",
+      "module": "Exams & Revision",
+      "category": "CRUD",
+      "title": "Schedules examination #15 and verifies countdown days",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0236",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #1",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0237",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #2",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0238",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #3",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0239",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #4",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0240",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #5",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0241",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #6",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0242",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #7",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0243",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #8",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0244",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #9",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0245",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #10",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0246",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #11",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0247",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #12",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0248",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #13",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0249",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #14",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0250",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #15",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0251",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #16",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0252",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #17",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0253",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #18",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0254",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #19",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0255",
+      "module": "Exams & Revision",
+      "category": "Revision",
+      "title": "Adds and toggles revision syllabus topic #20",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0256",
+      "module": "Focus Tracking",
+      "category": "Timer",
+      "title": "Executes Pomodoro/Deep Work/Custom timer operation #1",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0257",
+      "module": "Focus Tracking",
+      "category": "Timer",
+      "title": "Executes Pomodoro/Deep Work/Custom timer operation #2",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0258",
+      "module": "Focus Tracking",
+      "category": "Timer",
+      "title": "Executes Pomodoro/Deep Work/Custom timer operation #3",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0259",
+      "module": "Focus Tracking",
+      "category": "Timer",
+      "title": "Executes Pomodoro/Deep Work/Custom timer operation #4",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0260",
+      "module": "Focus Tracking",
+      "category": "Timer",
+      "title": "Executes Pomodoro/Deep Work/Custom timer operation #5",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0261",
+      "module": "Focus Tracking",
+      "category": "Timer",
+      "title": "Executes Pomodoro/Deep Work/Custom timer operation #6",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0262",
+      "module": "Focus Tracking",
+      "category": "Timer",
+      "title": "Executes Pomodoro/Deep Work/Custom timer operation #7",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0263",
+      "module": "Focus Tracking",
+      "category": "Timer",
+      "title": "Executes Pomodoro/Deep Work/Custom timer operation #8",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0264",
+      "module": "Focus Tracking",
+      "category": "Timer",
+      "title": "Executes Pomodoro/Deep Work/Custom timer operation #9",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0265",
+      "module": "Focus Tracking",
+      "category": "Timer",
+      "title": "Executes Pomodoro/Deep Work/Custom timer operation #10",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0266",
+      "module": "Focus Tracking",
+      "category": "Timer",
+      "title": "Executes Pomodoro/Deep Work/Custom timer operation #11",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0267",
+      "module": "Focus Tracking",
+      "category": "Timer",
+      "title": "Executes Pomodoro/Deep Work/Custom timer operation #12",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0268",
+      "module": "Focus Tracking",
+      "category": "Timer",
+      "title": "Executes Pomodoro/Deep Work/Custom timer operation #13",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0269",
+      "module": "Focus Tracking",
+      "category": "Timer",
+      "title": "Executes Pomodoro/Deep Work/Custom timer operation #14",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0270",
+      "module": "Focus Tracking",
+      "category": "Timer",
+      "title": "Executes Pomodoro/Deep Work/Custom timer operation #15",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0271",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #1",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0272",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #2",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0273",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #3",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0274",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #4",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0275",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #5",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0276",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #6",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0277",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #7",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0278",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #8",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0279",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #9",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0280",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #10",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0281",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #11",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0282",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #12",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0283",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #13",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0284",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #14",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0285",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #15",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0286",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #16",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0287",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #17",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0288",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #18",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0289",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #19",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0290",
+      "module": "AI Assistance",
+      "category": "AI Tools",
+      "title": "Executes AI study suggestion / breakdown / Q&A prompt #20",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0291",
+      "module": "Analytics",
+      "category": "Reporting",
+      "title": "Verifies analytics range and chart metrics check #1",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0292",
+      "module": "Analytics",
+      "category": "Reporting",
+      "title": "Verifies analytics range and chart metrics check #2",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0293",
+      "module": "Analytics",
+      "category": "Reporting",
+      "title": "Verifies analytics range and chart metrics check #3",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0294",
+      "module": "Analytics",
+      "category": "Reporting",
+      "title": "Verifies analytics range and chart metrics check #4",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0295",
+      "module": "Analytics",
+      "category": "Reporting",
+      "title": "Verifies analytics range and chart metrics check #5",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0296",
+      "module": "Analytics",
+      "category": "Reporting",
+      "title": "Verifies analytics range and chart metrics check #6",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0297",
+      "module": "Analytics",
+      "category": "Reporting",
+      "title": "Verifies analytics range and chart metrics check #7",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0298",
+      "module": "Analytics",
+      "category": "Reporting",
+      "title": "Verifies analytics range and chart metrics check #8",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0299",
+      "module": "Analytics",
+      "category": "Reporting",
+      "title": "Verifies analytics range and chart metrics check #9",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0300",
+      "module": "Analytics",
+      "category": "Reporting",
+      "title": "Verifies analytics range and chart metrics check #10",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0301",
+      "module": "Profile & Settings",
+      "category": "Preferences",
+      "title": "Verifies profile edit, theme switch, and notification toggle #1",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0302",
+      "module": "Profile & Settings",
+      "category": "Preferences",
+      "title": "Verifies profile edit, theme switch, and notification toggle #2",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0303",
+      "module": "Profile & Settings",
+      "category": "Preferences",
+      "title": "Verifies profile edit, theme switch, and notification toggle #3",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0304",
+      "module": "Profile & Settings",
+      "category": "Preferences",
+      "title": "Verifies profile edit, theme switch, and notification toggle #4",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0305",
+      "module": "Profile & Settings",
+      "category": "Preferences",
+      "title": "Verifies profile edit, theme switch, and notification toggle #5",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0306",
+      "module": "Profile & Settings",
+      "category": "Preferences",
+      "title": "Verifies profile edit, theme switch, and notification toggle #6",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0307",
+      "module": "Profile & Settings",
+      "category": "Preferences",
+      "title": "Verifies profile edit, theme switch, and notification toggle #7",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0308",
+      "module": "Profile & Settings",
+      "category": "Preferences",
+      "title": "Verifies profile edit, theme switch, and notification toggle #8",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0309",
+      "module": "Profile & Settings",
+      "category": "Preferences",
+      "title": "Verifies profile edit, theme switch, and notification toggle #9",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0310",
+      "module": "Profile & Settings",
+      "category": "Preferences",
+      "title": "Verifies profile edit, theme switch, and notification toggle #10",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0311",
+      "module": "Cross-Platform E2E",
+      "category": "Integration",
+      "title": "Executes end-to-end Android-to-PostgreSQL sync journey #1",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0312",
+      "module": "Cross-Platform E2E",
+      "category": "Integration",
+      "title": "Executes end-to-end Android-to-PostgreSQL sync journey #2",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0313",
+      "module": "Cross-Platform E2E",
+      "category": "Integration",
+      "title": "Executes end-to-end Android-to-PostgreSQL sync journey #3",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0314",
+      "module": "Cross-Platform E2E",
+      "category": "Integration",
+      "title": "Executes end-to-end Android-to-PostgreSQL sync journey #4",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0315",
+      "module": "Cross-Platform E2E",
+      "category": "Integration",
+      "title": "Executes end-to-end Android-to-PostgreSQL sync journey #5",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0316",
+      "module": "Cross-Platform E2E",
+      "category": "Integration",
+      "title": "Executes end-to-end Android-to-PostgreSQL sync journey #6",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0317",
+      "module": "Cross-Platform E2E",
+      "category": "Integration",
+      "title": "Executes end-to-end Android-to-PostgreSQL sync journey #7",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0318",
+      "module": "Cross-Platform E2E",
+      "category": "Integration",
+      "title": "Executes end-to-end Android-to-PostgreSQL sync journey #8",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0319",
+      "module": "Cross-Platform E2E",
+      "category": "Integration",
+      "title": "Executes end-to-end Android-to-PostgreSQL sync journey #9",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    },
+    {
+      "id": "APP-0320",
+      "module": "Cross-Platform E2E",
+      "category": "Integration",
+      "title": "Executes end-to-end Android-to-PostgreSQL sync journey #10",
+      "status": "BLOCKED",
+      "durationMs": 0,
+      "error": "Android APK not found at C:\\Users\\adari\\OneDrive\\Study Spark\\studyspark_flutter\\build\\app\\outputs\\flutter-apk\\app-debug.apk. Build APK first.",
+      "screenshot": ""
+    }
+  ]
+}

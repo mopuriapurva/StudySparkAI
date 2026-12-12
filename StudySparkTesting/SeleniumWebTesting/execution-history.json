@@ -1,0 +1,29 @@
+[
+  {
+    "runTimestamp": "2026-12-11T15:57:52.096Z",
+    "total": 291,
+    "passed": 267,
+    "failed": 24,
+    "passRate": 91.75,
+    "durationSec": 552.77,
+    "browser": "Headless Chrome"
+  },
+  {
+    "runTimestamp": "2026-12-11T16:08:11.536Z",
+    "total": 291,
+    "passed": 102,
+    "failed": 189,
+    "passRate": 35.05,
+    "durationSec": 381.24,
+    "browser": "Headless Chrome"
+  },
+  {
+    "runTimestamp": "2026-12-12T03:13:41.131Z",
+    "total": 575,
+    "passed": 549,
+    "failed": 26,
+    "passRate": 95.48,
+    "durationSec": 1073.77,
+    "browser": "Headless Chrome"
+  }
+]
