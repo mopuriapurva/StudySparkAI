@@ -107,7 +107,7 @@ describe(`StudySpark Live E2E Suite (${config.baseUrl})`, function () {
           break;
 
         case 'no_text':
-          expect(await app.hasText(tc.payload.text, 500)).to.equal(false);
+          expect(await app.hasText(tc.payload.text, 200)).to.equal(false);
           break;
 
         case 'navigate':

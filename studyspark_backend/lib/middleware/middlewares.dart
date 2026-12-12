@@ -44,7 +44,8 @@ Middleware corsMiddleware(String allowedOrigin) {
         'Access-Control-Allow-Origin': allowedOrigin,
         'Access-Control-Allow-Methods': 'GET, POST, PUT, PATCH, DELETE, OPTIONS',
         'Access-Control-Allow-Headers':
-            'Origin, Content-Type, Accept, Authorization, X-Requested-With',
+            'Origin, Content-Type, Accept, Authorization, X-Requested-With, Access-Control-Request-Private-Network',
+        'Access-Control-Allow-Private-Network': 'true',
         'Access-Control-Max-Age': '86400',
       };
       if (request.method == 'OPTIONS') {

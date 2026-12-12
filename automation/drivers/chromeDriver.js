@@ -14,6 +14,8 @@ async function createChromeDriver() {
     '--disable-gpu',
     '--window-size=1440,900',
     '--force-renderer-accessibility',
+    '--allow-running-insecure-content',
+    '--disable-features=BlockInsecurePrivateNetworkRequests',
   );
   options.setLoggingPrefs({ browser: 'ALL' });
 

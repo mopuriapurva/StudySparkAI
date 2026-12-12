@@ -25,20 +25,20 @@ class BasePage {
     return new Promise((r) => setTimeout(r, ms));
   }
 
-  async withRetry(fn, attempts = config.retries + 1) {
+  async withRetry(fn, attempts = 2) {
     let lastError;
     for (let i = 0; i < attempts; i++) {
       try {
         return await fn();
       } catch (err) {
         lastError = err;
-        await this.sleep(300);
+        await this.sleep(150);
       }
     }
     throw lastError;
   }
 
-  async findSemantic(id, label, timeout = 12000) {
+  async findSemantic(id, label, timeout = 5000) {
     return this.driver.wait(async () => {
       const a = await this.driver.findElements(By.css(`[flt-semantics-identifier="${id}"]`));
       if (a.length > 0) return a[0];
@@ -107,7 +107,7 @@ class BasePage {
     }, 2);
   }
 
-  async hasText(text, timeout = 8000) {
+  async hasText(text, timeout = 4000) {
     try {
       await this.driver.wait(async () => {
         return await this.driver.executeScript(`

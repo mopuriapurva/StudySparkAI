@@ -143,7 +143,7 @@ async function runStandalone() {
   if ((process.env.TEST_HEADLESS || 'true').toLowerCase() !== 'false') {
     options.addArguments('--headless=new');
   }
-  options.addArguments('--no-sandbox', '--disable-dev-shm-usage', '--window-size=1440,900', '--force-renderer-accessibility');
+  options.addArguments('--no-sandbox', '--disable-dev-shm-usage', '--window-size=1440,900', '--force-renderer-accessibility', '--allow-running-insecure-content', '--disable-features=BlockInsecurePrivateNetworkRequests');
 
   const localDriver = 'C:\\Users\\adari\\Downloads\\chromedriver-win32\\chromedriver.exe';
   const builder = new Builder().forBrowser('chrome').setChromeOptions(options);
